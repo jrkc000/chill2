@@ -1,0 +1,68 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px;
+  }
+  
+  h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    animation: rainbow 3s linear infinite;
+    background: linear-gradient(90deg, red, yellow, lime, cyan, magenta, red);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  
+  @keyframes rainbow {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+  }
+  
+  #question {
+    font-size: 28px;
+    margin: 20px;
+  }
+  
+  #options button {
+    margin: 10px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: white;
+    transition: all 0.2s;
+  }
+  
+  #options button:hover {
+    background: #ffe5ec;
+    transform: scale(1.1);
+  }
+  
+  #feedback {
+    display: none;
+    margin-top: 30px;
+  }
+  
+  #feedback-text {
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  
+  #meme {
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+  
+  /* Screen shake animation */
+  @keyframes shake {
+    0% { transform: translate(0px, 0px); }
+    25% { transform: translate(10px, -10px); }
+    50% { transform: translate(-10px, 10px); }
+    75% { transform: translate
+  
